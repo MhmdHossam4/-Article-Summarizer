@@ -6,3 +6,5 @@ Text summarization project comparing an extractive baseline (TextRank) with a fi
 
 pip install -r requirements.txt
 streamlit run app.py
+
+Live app: https://7yk9qrrqfurff3zzfdxxmx.streamlit.app/
