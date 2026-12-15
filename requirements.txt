@@ -1,6 +1,3 @@
 streamlit
-datasets
-rouge_score
+nltk
 sumy
-transformers
-torch
