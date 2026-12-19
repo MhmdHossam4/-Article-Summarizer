@@ -1,0 +1,1 @@
+from .predict import summarize_article
