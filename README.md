@@ -127,16 +127,16 @@ The three learning rates ended within about 0.004 ROUGE-1 of each other, which i
 ## Repository structure
  
 ```
-.
 ├── app.py                # Streamlit app (Lead-3, TextRank, T5-small)
 ├── model/
 │   ├── __init__.py
 │   ├── predict.py        # loads the fine-tuned model from the Hub and summarizes
 │   └── preprocess.py     # text cleaning and tokenization helpers
+├── Screenshots/          # screenshots of the app
 ├── notebook.ipynb        # experiments, training and evaluation (see below)
 ├── requirements.txt
 └── README.md
-```
+ ```
  
 **`notebook.ipynb`** covers the whole pipeline in order: imports, loading the data, exploratory analysis, preprocessing, baselines (Lead-3 and TextRank), T5-small fine-tuning (experimental and final run), evaluation (pretrained vs. fine-tuned on 500 test articles), and exporting the model.
  
