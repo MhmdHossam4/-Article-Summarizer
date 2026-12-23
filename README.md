@@ -56,17 +56,17 @@ All scores are average ROUGE F-measures.
  
 | Method | Evaluated on | ROUGE-1 | ROUGE-2 | ROUGE-L |
 |---|---|---|---|---|
-| Lead-3 (first 3 sentences) | 100 validation articles | 0.4234 | 0.1897 | 0.2613 |
-| TextRank | 100 validation articles | 0.3094 | 0.1090 | 0.1952 |
+| Lead-3 (first 3 sentences) | 500 test articles | 0.4003 | 0.1746 | 0.2510 |
+| TextRank | 500 test articles | 0.2856 | 0.0945 | 0.1761 |
 | T5-small, pretrained (no fine-tuning) | 500 test articles | 0.3594 | 0.1514 | 0.2543 |
 | **T5-small, fine-tuned (ours)** | 500 test articles | **0.4108** | **0.1896** | **0.2928** |
  
-> The baselines and the T5 models were scored on different article samples, so compare them with care. ROUGE-L here is the plain `rougeL` variant, which gives lower values than the `rougeLsum` numbers reported in papers.
+> ROUGE-L here is the plain `rougeL` variant, which gives lower values than the `rougeLsum` numbers reported in papers.
  
 **Key findings**
  
 - Fine-tuning improved every score over the pretrained model: **+0.051 ROUGE-1, +0.038 ROUGE-2, +0.039 ROUGE-L**. Summaries also became closer to the reference length (47.6 words on average, against 41.8).
-- Lead-3 is hard to beat on news: our model is on par with it on ROUGE-1 and ROUGE-2 and ahead on ROUGE-L.
+- Lead-3 is hard to beat on news, but on the same 500 test articles our model is ahead of it on all three scores: **+0.0105 ROUGE-1, +0.0150 ROUGE-2, +0.0418 ROUGE-L**.
 - Across the three 5,000-article experiments ROUGE stayed nearly flat from epoch to epoch, and the final run on 10 times more data scored at the same level (see below). This suggests T5-small reaches its limit on this dataset quickly.
  
 ### Hyperparameter tuning
