@@ -3,6 +3,3 @@ nltk==3.10.4
 sumy==0.15.0
 transformers==5.27.1
 torch==2.15.0
-spacy==3.8.21
-rouge_score
-datasets==5.2.0

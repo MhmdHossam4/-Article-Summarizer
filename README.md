@@ -15,7 +15,7 @@
  
 </div>
  
-<!-- Add a screenshot of the app here:  ![App screenshot](docs/demo.png)  -->
+![Article Summarizer app running T5-small](Screenshots/exp1_T5-small.png)
  
 ## Overview
  
@@ -36,6 +36,20 @@ Try it here: **https://7yk9qrrqfurff3zzfdxxmx.streamlit.app/**
  
 Paste an article, choose a method (Lead-3, TextRank or T5-small) and click **Summarize**. The first T5-small request can take longer while the model loads.
  
+## Screenshots
+ 
+### Example 1
+ 
+| Lead-3 | TextRank | T5-small |
+|---|---|---|
+| ![Example 1 Lead-3](Screenshots/exp1_Lead3.png) | ![Example 1 TextRank](Screenshots/exp1_TextRank.png) | ![Example 1 T5-small](Screenshots/exp1_T5-small.png) |
+ 
+### Example 2
+ 
+| Lead-3 | TextRank | T5-small |
+|---|---|---|
+| ![Example 2 Lead-3](Screenshots/exp2_Lead3.png) | ![Example 2 TextRank](Screenshots/exp2_TextRank.png) | ![Example 2 T5-small](Screenshots/exp2_T5-small.png) |
+ 
 ## How it works
  
 ```mermaid
@@ -48,7 +62,7 @@ flowchart LR
  
 - **Lead-3:** returns the first three sentences of the article. A very strong baseline on news.
 - **TextRank:** extractive summary that ranks sentences with a graph algorithm (`sumy`).
-- **T5-small (fine-tuned):** an abstractive model that writes new sentences. The weights are hosted on the Hugging Face Hub and are downloaded automatically when the app starts.
+- **T5-small (fine-tuned):** an abstractive model that writes new sentences. The weights are hosted on the Hugging Face Hub and are downloaded automatically the first time T5-small is selected.
  
 ## Results
  
